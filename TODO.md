@@ -1,6 +1,6 @@
-TODO:
+# TODO:
 
-# Unlicensing ###################################################################################################
++ Unlicensing 
 
 At time of this writting after unlicensing we must manually wait for the iControlREST API to be available again.
 
